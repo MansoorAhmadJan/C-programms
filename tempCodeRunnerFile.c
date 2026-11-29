@@ -1,21 +1,16 @@
-scanf("%f %f %f",&a,&b,&c);
+#include<stdio.h>
+int main(){
+int n;
+printf("enter the value of n\n");
+scanf("%d",&n);
+int sum=0;
 
-if (a+b&&b+c>a+c)
+for (int  i = 1; i <=n; i++)
 {
-    /* code */printf("valid traingle\n");
-}
-else if (b+c&&a+c>a+b)
-{
-    /* code */printf("valid triangle\n");
-}
-else if (a+b&&b+c>a+c)
-{
-    /* code */printf("valid triangle\n");
+    /* code */sum=sum+i;
 }
 
-else{
-    printf("not a triangle\n");
-}
-
+printf("%d",sum);
 
 return 0;
+}
