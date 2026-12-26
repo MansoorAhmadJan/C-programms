@@ -8,6 +8,7 @@ A collection of C programming exercises completed while building programming fun
 - User input and output
 - Conditional statements and loops
 - Basic arithmetic and problem solving
+- Number manipulation: digit counting, reversal and palindrome checks
 - Bitwise operations
 
 ## Getting started
